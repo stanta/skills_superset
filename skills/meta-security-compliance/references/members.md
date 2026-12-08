@@ -1,11 +1,14 @@
 # Children of meta-security-compliance
 
-37 atomic skills. Search **in this Markdown file** for the required topic or name; no script is involved.
+41 atomic skills. Search **in this Markdown file** for the required topic or name; no script is involved.
 
 Each entry is **original skill ID** — when to use — exact SKILL.md path **relative to this `references/` directory** (three levels up to the atomic skill root).
 
+- **agent-integration-security-review** — Review agents and integrations for injection, SSRF, delegated tokens and tenant leaks. — `../../../atomic-skills/agent-integration-security-review/SKILL.md`
 - **agent-lifecycle-hook-development** — Build lifecycle hooks for agent sessions and tool events with portable policy contracts and runtime-specific event adapters. — `../../../atomic-skills/agent-lifecycle-hook-development/SKILL.md`
 - **agent-policy-hook-rules** — Write portable event-driven agent policy rules and map them to supported runtime hooks, CI gates or tool permission checks. — `../../../atomic-skills/agent-policy-hook-rules/SKILL.md`
+- **agent-sandbox-multimodal** — Isolate code execution, file conversions, OCR and multimodal workloads from trusted hosts. — `../../../atomic-skills/agent-sandbox-multimodal/SKILL.md`
+- **ai-platform-identity-acl** — Enforce separate user, role, resource, tool and tenant-data permissions in AI apps. — `../../../atomic-skills/ai-platform-identity-acl/SKILL.md`
 - **assess-patch-risk** — Assess an immutable patch artifact's program impact, regression risk, and auto-merge eligibility. Use for generated patch files, provider pull-request diffs, or commit ranges when revie — `../../../atomic-skills/assess-patch-risk/SKILL.md`
 - **attack-path-analysis** — Use when Codex is already in the attack-path-analysis phase of a security scan or the user explicitly asks to trace a security finding from source to sink and calibrate severity. Do not — `../../../atomic-skills/attack-path-analysis/SKILL.md`
 - **audit** — Audit existing project documentation for quality, completeness, consistency, and code alignment. Scans docs against the actual codebase to find stale references, missing coverage, inter — `../../../atomic-skills/audit/SKILL.md`
@@ -18,6 +21,7 @@ Each entry is **original skill ID** — when to use — exact SKILL.md path **re
 - **github-actions-devsecops** — Use when designing, reviewing or hardening GitHub Actions CI/CD, runners, releases and supply-chain security. — `../../../atomic-skills/github-actions-devsecops/SKILL.md`
 - **gitlab-cicd-devsecops** — Design, implement, review, and harden GitLab CI/CD delivery systems, including .gitlab-ci.yml, CI/CD Components, runners, protected environments, deployment approvals, GitOps, OIDC, sec — `../../../atomic-skills/gitlab-cicd-devsecops/SKILL.md`
 - **imessage-channel-access** — Manage iMessage-based agent access and sender authorization using provider-neutral policy and an approved host adapter. — `../../../atomic-skills/imessage-channel-access/SKILL.md`
+- **mcp-tool-authorization** — Authorize MCP discovery, tool execution and underlying records for verified callers. — `../../../atomic-skills/mcp-tool-authorization/SKILL.md`
 - **mixpanel-auth** — Manage Mixpanel Headless authentication: check session state, list/add/use accounts, run OAuth login, switch projects/workspaces, manage targets, and check bridge credentials. — `../../../atomic-skills/mixpanel-auth/SKILL.md`
 - **model-audit-tieout** — Use when auditing existing Public Equity Investing models or spreadsheets. Do not use to build a new model from scratch. — `../../../atomic-skills/model-audit-tieout/SKILL.md`
 - **portfolio-risk-management** — Use when sizing Public Equity Investing positions, finding equity hedges, or building an integrated position-and-hedge risk plan from a listed-equity thesis. Do not use for thesis const — `../../../atomic-skills/portfolio-risk-management/SKILL.md`

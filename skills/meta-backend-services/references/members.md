@@ -1,9 +1,15 @@
 # Children of meta-backend-services
 
-37 atomic skills. Search **in this Markdown file** for the required topic or name; no script is involved.
+43 atomic skills. Search **in this Markdown file** for the required topic or name; no script is involved.
 
 Each entry is **original skill ID** — when to use — exact SKILL.md path **relative to this `references/` directory** (three levels up to the atomic skill root).
 
+- **agent-openapi-tools** — Expose existing REST/OpenAPI endpoints as bounded authorized agent tools or Actions. — `../../../atomic-skills/agent-openapi-tools/SKILL.md`
+- **agent-service-api-integration** — Invoke saved agents via service APIs, webhooks and schedules with idempotent jobs. — `../../../atomic-skills/agent-service-api-integration/SKILL.md`
+- **agent-workflow-approval-state** — Build deterministic business states, retry loops, checkpoints and human approvals. — `../../../atomic-skills/agent-workflow-approval-state/SKILL.md`
+- **ai-platform-backup-recovery** — Restore chat, identity, files, vector state and checkpoints from tested multi-store backups. — `../../../atomic-skills/ai-platform-backup-recovery/SKILL.md`
+- **ai-platform-deployment-config** — Deploy and troubleshoot versioned config, services, networks and secrets in AI applications. — `../../../atomic-skills/ai-platform-deployment-config/SKILL.md`
+- **ai-platform-identity-acl** — Enforce separate identity, capability, agent, tool and tenant-data permissions. — `../../../atomic-skills/ai-platform-identity-acl/SKILL.md`
 - **api-designer** — Use when designing REST or GraphQL APIs, creating OpenAPI specifications, or planning API architecture. Invoke for resource modeling, versioning strategies, pagination patterns, error h — `../../../atomic-skills/api-designer/SKILL.md`
 - **building-mcp-server-on-cloudflare** — Builds remote MCP (Model Context Protocol) servers on Cloudflare Workers with tools, OAuth authentication, and production deployment. Generates server code, configures auth providers, a — `../../../atomic-skills/building-mcp-server-on-cloudflare/SKILL.md`
 - **database-optimizer** — Optimizes database queries and improves performance across PostgreSQL and MySQL systems. Use when investigating slow queries, analyzing execution plans, or optimizing database performan — `../../../atomic-skills/database-optimizer/SKILL.md`

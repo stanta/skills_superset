@@ -6,6 +6,7 @@ description: >
   Additional scope: Git collaboration and GitHub pull request review; portable agent roles, extension packages, instructions and MCP server architecture.
   Simplicity scope: Lean, KISS, YAGNI, AHA, overengineering, architecture/code bloat, obsolete-code removal and complexity review; оверинжиниринг, раздувание кода, упрощение архитектуры.
   Focused methods: Ponytail-inspired solution ladder, risk-first review and shortcut debt with observable revisit conditions; лестница решений, временные компромиссы.
+  Cross-platform AI host scope: ai-platform-release-migration, agent-sdk-runtime-boundary; пользовательские агенты, инструменты, SDK и ACL.
 ---
 
 # meta-software-architecture
@@ -55,3 +56,8 @@ Use the existing file-search tool on the exact path from the child catalog; for 
 - **task-contract-designer** — Convert ambiguous LLM work into typed inputs, outputs, invariants and measurable evidence requirements using DSPy signatures. Read `../../atomic-skills/task-contract-designer/SKILL.md`.
 - **multi-step-reasoning** — Build a small typed multi-stage DSPy program with verifiable intermediate artifacts. Read `../../atomic-skills/multi-step-reasoning/SKILL.md`.
 - **agent-architecture-evolver** — Experiment with program structure using DSPy Flex/GEPA under isolated code execution and independent review. Read `../../atomic-skills/agent-architecture-evolver/SKILL.md`.
+
+
+## Portable AI host routes
+
+For tasks involving AI application runtimes, search [the local catalog](references/members.md) for `ai-platform-release-migration`, `agent-sdk-runtime-boundary`. Open 1–3 relevant atomic skills; consult the [host adapter guide](../../docs/guides/agent-platform-adapters.md) only for installed-host configuration.

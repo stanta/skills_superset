@@ -1,6 +1,6 @@
 # Children of meta-agent-systems
 
-81 atomic skills. Search **in this Markdown file** for the required topic or name; no script is involved.
+90 atomic skills. Search **in this Markdown file** for the required topic or name; no script is involved.
 
 Each entry is **original skill ID** — when to use — exact SKILL.md path **relative to this `references/` directory** (three levels up to the atomic skill root).
 
@@ -15,14 +15,20 @@ Each entry is **original skill ID** — when to use — exact SKILL.md path **re
 - **agent-instructions-maintainer** — Audit and maintain CLAUDE.md, AGENTS.md, repository agent rules and equivalent instruction files for any coding agent without overwriting project intent. — `../../../atomic-skills/agent-instructions-maintainer/SKILL.md`
 - **agent-lifecycle-hook-development** — Build lifecycle hooks for agent sessions and tool events with portable policy contracts and runtime-specific event adapters. — `../../../atomic-skills/agent-lifecycle-hook-development/SKILL.md`
 - **agent-mcp-integration** — Integrate MCP servers into heterogeneous agent hosts with compatible transport, authentication, scoped tools and observable failures. — `../../../atomic-skills/agent-mcp-integration/SKILL.md`
+- **agent-openapi-tools** — Expose existing REST/OpenAPI endpoints as bounded authorized agent tools or Actions. — `../../../atomic-skills/agent-openapi-tools/SKILL.md`
 - **agent-policy-hook-rules** — Write portable event-driven agent policy rules and map them to supported runtime hooks, CI gates or tool permission checks. — `../../../atomic-skills/agent-policy-hook-rules/SKILL.md`
 - **agent-role-development** — Design bounded specialist agent roles and subagents with explicit delegation, tool permissions, outputs and host-neutral manifests. — `../../../atomic-skills/agent-role-development/SKILL.md`
+- **agent-sandbox-multimodal** — Isolate code execution, file conversion, OCR and multimodal workloads from the agent host. — `../../../atomic-skills/agent-sandbox-multimodal/SKILL.md`
+- **agent-sdk-runtime-boundary** — Extend a host agent runtime or remote worker while preserving policy, identity and streaming. — `../../../atomic-skills/agent-sdk-runtime-boundary/SKILL.md`
+- **agent-service-api-integration** — Invoke saved agents via service APIs, webhooks or schedules with durable idempotency. — `../../../atomic-skills/agent-service-api-integration/SKILL.md`
 - **agent-session-telemetry** — Analyze heterogeneous agent session logs for token use, tool calls, caching, delegation and costly loops with local-first privacy protections. — `../../../atomic-skills/agent-session-telemetry/SKILL.md`
 - **agent-skill-development** — Develop and evaluate reusable cross-agent Agent Skills using progressive disclosure, evidence-based triggers and baseline regression tests. — `../../../atomic-skills/agent-skill-development/SKILL.md`
 - **agent-work-impact-report** — Measure agent-assisted development impact using consented local session metadata and version-control evidence without uploading raw transcripts. — `../../../atomic-skills/agent-work-impact-report/SKILL.md`
+- **agent-workflow-approval-state** — Design deterministic stateful agent branches, bounded loops, checkpoints and human approvals. — `../../../atomic-skills/agent-workflow-approval-state/SKILL.md`
 - **ai-agent-control-plane-dashboard** — This skill should be used when designing, reviewing, or extending dashboards and operator consoles for AI agents, LLM applications, autonomous workflows, and multi-agent systems. Apply  — `../../../atomic-skills/ai-agent-control-plane-dashboard/SKILL.md`
 - **ai-agent-response-data-quality** — Verify high-stakes AI-agent/RAG answers claim by claim: authoritative provenance, deterministic calculations, freshness, missing-data clarification, safe abstention and release gates. — `../../../atomic-skills/ai-agent-response-data-quality/SKILL.md`
 - **ai-gateway** — Vercel AI Gateway expert guidance. Use when configuring model routing, provider failover, cost tracking, or managing multiple AI providers through a unified API. — `../../../atomic-skills/ai-gateway/SKILL.md`
+- **ai-platform-capacity-cost** — Measure model and tool costs, quotas, multi-replica latency and completed-task success. — `../../../atomic-skills/ai-platform-capacity-cost/SKILL.md`
 - **ai-sdk** — Vercel AI SDK expert guidance. Use when building AI-powered features — chat interfaces, text generation, structured output, tool calling, agents, MCP integration, streaming, embeddings, — `../../../atomic-skills/ai-sdk/SKILL.md`
 - **atlassian-mcp** — Integrates with Atlassian products to manage project tracking and documentation via MCP protocol. Use when querying Jira issues with JQL filters, creating and updating tickets with cust — `../../../atomic-skills/atlassian-mcp/SKILL.md`
 - **building-ai-agent-on-cloudflare** — Builds AI agents on Cloudflare using the Agents SDK with state management, real-time WebSockets, scheduled tasks, tool integration, and chat capabilities. Generates production-ready age — `../../../atomic-skills/building-ai-agent-on-cloudflare/SKILL.md`
@@ -47,6 +53,7 @@ Each entry is **original skill ID** — when to use — exact SKILL.md path **re
 - **langgraph-agent-runtime** — This skill should be used when designing, implementing, debugging, reviewing, or operating LangGraph-based agent workflows, especially state schemas, reducers, node contracts, condition — `../../../atomic-skills/langgraph-agent-runtime/SKILL.md`
 - **llm-context-compressor** — This skill should be used when compressing, summarizing, pruning, budgeting, or restructuring long LLM context for chat histories, agent traces, tool outputs, RAG evidence, codebase sni — `../../../atomic-skills/llm-context-compressor/SKILL.md`
 - **llm-observability-ops** — This skill should be used when instrumenting, reviewing, or operating observability for LLM applications, especially traces, prompts, tool calls, retrieval spans, model comparisons, and — `../../../atomic-skills/llm-observability-ops/SKILL.md`
+- **llm-provider-compatibility-gate** — Validate LLM providers for streaming, tools, structured output and limits. — `../../../atomic-skills/llm-provider-compatibility-gate/SKILL.md`
 - **long-context-research** — Research large document corpora with RLM-style programmatic exploration, bounded subcalls and source-located synthesis. — `../../../atomic-skills/long-context-research/SKILL.md`
 - **long-horizon-context-management** — Use when designing, implementing, reviewing, debugging, or evaluating context management for long-running LLM agents and tool-using coding assistants. Applies a two-plane architecture:  — `../../../atomic-skills/long-horizon-context-management/SKILL.md`
 - **mcp-builder** — This skill should be used when designing, building, reviewing, securing, testing, packaging, publishing, or modernizing Model Context Protocol (MCP) servers in Python or TypeScript, inc — `../../../atomic-skills/mcp-builder/SKILL.md`
@@ -55,6 +62,7 @@ Each entry is **original skill ID** — when to use — exact SKILL.md path **re
 - **mcp-interactive-app-builder** — Build secure interactive MCP applications with in-chat widgets, accessible UI and transport-specific adapters for any compatible host. — `../../../atomic-skills/mcp-interactive-app-builder/SKILL.md`
 - **mcp-local-bundle-packager** — Package portable local MCP servers with explicit runtime dependencies, signed artifacts and least-privilege installation guidance. — `../../../atomic-skills/mcp-local-bundle-packager/SKILL.md`
 - **mcp-server-design-router** — Select and scaffold the right Model Context Protocol server deployment, tool-surface design and authentication flow across agent runtimes. — `../../../atomic-skills/mcp-server-design-router/SKILL.md`
+- **mcp-tool-authorization** — Authorize MCP discovery, tool execution and business records for each caller. — `../../../atomic-skills/mcp-tool-authorization/SKILL.md`
 - **model-cost-optimizer** — Choose model routing and optimizer configurations that meet measured quality/safety floors at lower complete lifecycle cost. — `../../../atomic-skills/model-cost-optimizer/SKILL.md`
 - **multi-step-reasoning** — Build a small typed multi-stage DSPy program with verifiable intermediate artifacts. — `../../../atomic-skills/multi-step-reasoning/SKILL.md`
 - **n8n-mcp-tools-expert** — Expert guide for using n8n-mcp MCP tools effectively. Use when searching for nodes, validating configurations, accessing templates, managing workflows, or using any n8n-mcp tool. Provid — `../../../atomic-skills/n8n-mcp-tools-expert/SKILL.md`
@@ -70,6 +78,7 @@ Each entry is **original skill ID** — when to use — exact SKILL.md path **re
 - **prompt-security-redteam** — This skill should be used when red-teaming prompts, memory pipelines, RAG contexts, and tool-using assistants for prompt injection, data exfiltration, unsafe tool execution, policy bypa — `../../../atomic-skills/prompt-security-redteam/SKILL.md`
 - **public-equity-investing-user-context** — Initialize, inspect, save, update, forget, export, or explicitly reset the Public Equity Investing plugin's local user context, source setup, or optional automation setup. Use only when — `../../../atomic-skills/public-equity-investing-user-context/SKILL.md`
 - **rag-architect** — Designs and implements production-grade RAG systems by chunking documents, generating embeddings, configuring vector stores, building hybrid search pipelines, applying reranking, and ev — `../../../atomic-skills/rag-architect/SKILL.md`
+- **rag-content-access-lifecycle** — Implement owner/tenant-scoped RAG retrieval, citations, ACL updates and deletion. — `../../../atomic-skills/rag-content-access-lifecycle/SKILL.md`
 - **rag-optimizer** — Improve retrieval-augmented generation with separate retrieval, grounding, answer-quality and efficiency metrics. — `../../../atomic-skills/rag-optimizer/SKILL.md`
 - **rlm-roec-context-reasoning** — Best practices for Recursive Language Models (RLM) and recursive reasoning over external context (ROEC). Use when evidence is too large, distributed, heterogeneous, conflicting, or dyna — `../../../atomic-skills/rlm-roec-context-reasoning/SKILL.md`
 - **self-refinement** — Use bounded candidate search and feedback-based correction (BestOfN, Refine) for verifiable outputs. — `../../../atomic-skills/self-refinement/SKILL.md`

@@ -47,6 +47,29 @@ For a request naming a particular original skill, use [the exact-name registry](
 - [`meta-web3-blockchain`](skills/meta-web3-blockchain/SKILL.md) — blockchain nodes and validators, TON, smart contracts and Web3.
 - [`meta-specialist-catalog`](skills/meta-specialist-catalog/SKILL.md) — rare domains and exact lookup of an original skill.
 
+## Portable AI application and agent-host skills
+
+14 cross-project skills derived from an earlier 19-skill LibreChat-focused kit. They cover deployment, models, MCP/OpenAPI, identity and tool ACL, SDK modules, human-approved workflows, RAG, sandboxing and operations **without depending on one chat host**. Existing skills such as `agent-mcp-integration`, `mcp-developer`, `rag-optimizer`, `agent-evals-lab`, `agent-skill-development` and `llm-observability-ops` are reused for overlapping work. Select 1–3 relevant children via the first-level meta catalog; do not bulk-load the family.
+
+| Atomic skill | Use |
+| --- | --- |
+| [`ai-platform-backup-recovery`](atomic-skills/ai-platform-backup-recovery/SKILL.md) | Multi-store backup and verified restore. |
+| [`ai-platform-capacity-cost`](atomic-skills/ai-platform-capacity-cost/SKILL.md) | AI workload latency, quotas, cost and scaling. |
+| [`ai-platform-deployment-config`](atomic-skills/ai-platform-deployment-config/SKILL.md) | Self-hosted AI app deployment and effective config. |
+| [`ai-platform-identity-acl`](atomic-skills/ai-platform-identity-acl/SKILL.md) | SSO, roles, agents, tools and tenant data access. |
+| [`ai-platform-release-migration`](atomic-skills/ai-platform-release-migration/SKILL.md) | Compatible upgrades and rollback. |
+| [`agent-integration-security-review`](atomic-skills/agent-integration-security-review/SKILL.md) | Prompt injection, SSRF, delegated credentials and isolation tests. |
+| [`agent-openapi-tools`](atomic-skills/agent-openapi-tools/SKILL.md) | REST/OpenAPI integrations as bounded agent tools. |
+| [`agent-sandbox-multimodal`](atomic-skills/agent-sandbox-multimodal/SKILL.md) | Isolated code execution, media and artifact workflows. |
+| [`agent-sdk-runtime-boundary`](atomic-skills/agent-sdk-runtime-boundary/SKILL.md) | Extending host SDK runtimes and remote workers. |
+| [`agent-service-api-integration`](atomic-skills/agent-service-api-integration/SKILL.md) | Invoke agents via API, events, jobs and schedules. |
+| [`agent-workflow-approval-state`](atomic-skills/agent-workflow-approval-state/SKILL.md) | Conditional state machines, HITL, retries and resume. |
+| [`llm-provider-compatibility-gate`](atomic-skills/llm-provider-compatibility-gate/SKILL.md) | Streaming, tool calling, model gateway capability checks. |
+| [`mcp-tool-authorization`](atomic-skills/mcp-tool-authorization/SKILL.md) | Per-user MCP discovery, invocation and record access. |
+| [`rag-content-access-lifecycle`](atomic-skills/rag-content-access-lifecycle/SKILL.md) | User-scoped RAG, indexing, citations and deletion. |
+
+See the [original-to-portable mapping](docs/guides/portable-agent-platform-skills.md) and [host adapters, including LibreChat](docs/guides/agent-platform-adapters.md). Host-specific configuration is **not** assumed to exist on other platforms.
+
 ## DSPy-derived AI engineering skills
 
 Twelve portable skills for typed LLM contracts, evaluation, prompt/demo optimization, bounded refinement, RLM research, RAG/tool use, staged reasoning, cost comparisons, architecture experiments and independent regression gating. Start at [the guide](docs/guides/dspy-agent-skills.md) or choose a relevant meta-skill; direct lookup remains available in the [exact-name registry](skills/meta-specialist-catalog/references/legacy-names.md).

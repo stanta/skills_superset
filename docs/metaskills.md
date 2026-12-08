@@ -64,6 +64,12 @@ catalog's directory and verifies the first-level visibility boundary.
 This is a filesystem-based semantic taxonomy, not a claim of measured
 token savings or perfect routing quality.
 
+## Portable AI application integrations
+
+Use existing first-level `meta-agent-systems`, `meta-backend-services`, `meta-devops-cloud`, `meta-security-compliance`, `meta-machine-learning`, `meta-software-architecture`, `meta-testing-quality` or `meta-workplace-integrations` according to the actual task. Their static member catalogs now route to 14 host-neutral skills for LLM platform operation, MCP authorization, OpenAPI tools, agent SDKs, approvals and scoped RAG. No new top-level meta-skill is needed.
+
+[Origin-to-destination mapping](guides/portable-agent-platform-skills.md) preserves coverage of the original 19 LibreChat-specific topics. The [optional host adapter](guides/agent-platform-adapters.md) contains version-sensitive LibreChat examples. Keep a portable procedure separate from UI buttons, YAML field names and SDK protocols of any particular host. Verify full skill bodies with ordinary file reading and run actual tests before making success claims.
+
 ## Software simplicity routing
 
 Overengineering, architecture/code bloat, Lean, KISS, YAGNI, AHA,

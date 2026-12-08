@@ -6,6 +6,7 @@ description: >
   Additional scope: portable agent skills, runtime adapters, MCP apps, lifecycle hooks, subagents, instruction files and session telemetry.
   Cross-domain scope: AI-generated or multiagent overengineering and code bloat; раздувание кода ИИ-агентами.
   Evaluation scope: baseline/current/candidate coding-skill comparisons, Ponytail-inspired comparative trials, actual skill-loading evidence; сравнительные испытания скиллов.
+  Cross-platform AI host scope: ai-platform-capacity-cost, agent-openapi-tools, agent-sandbox-multimodal, agent-sdk-runtime-boundary, agent-service-api-integration, agent-workflow-approval-state, llm-provider-compatibility-gate, mcp-tool-authorization, rag-content-access-lifecycle; пользовательские агенты, инструменты, SDK и ACL.
 ---
 
 # meta-agent-systems
@@ -55,3 +56,8 @@ Use the existing file-search tool on the exact path from the child catalog; for 
 - **multi-step-reasoning** — Build a small typed multi-stage DSPy program with verifiable intermediate artifacts. Read `../../atomic-skills/multi-step-reasoning/SKILL.md`.
 - **model-cost-optimizer** — Choose model routing and optimizer configurations that meet measured quality/safety floors at lower complete lifecycle cost. Read `../../atomic-skills/model-cost-optimizer/SKILL.md`.
 - **agent-architecture-evolver** — Experiment with program structure using DSPy Flex/GEPA under isolated code execution and independent review. Read `../../atomic-skills/agent-architecture-evolver/SKILL.md`.
+
+
+## Portable AI host routes
+
+For tasks involving AI application runtimes, search [the local catalog](references/members.md) for `ai-platform-capacity-cost`, `agent-openapi-tools`, `agent-sandbox-multimodal`, `agent-sdk-runtime-boundary`, `agent-service-api-integration`, `agent-workflow-approval-state`, `llm-provider-compatibility-gate`, `mcp-tool-authorization`, `rag-content-access-lifecycle`. Open 1–3 relevant atomic skills; consult the [host adapter guide](../../docs/guides/agent-platform-adapters.md) only for installed-host configuration.

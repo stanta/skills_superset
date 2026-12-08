@@ -1,11 +1,15 @@
 # Children of meta-devops-cloud
 
-74 atomic skills. Search **in this Markdown file** for the required topic or name; no script is involved.
+78 atomic skills. Search **in this Markdown file** for the required topic or name; no script is involved.
 
 Each entry is **original skill ID** — when to use — exact SKILL.md path **relative to this `references/` directory** (three levels up to the atomic skill root).
 
 - **agent-automation-recommender** — Analyze any agent-enabled repository and recommend compatible skills, subagents, lifecycle hooks, MCP tools and CI automations with measurable benefits. — `../../../atomic-skills/agent-automation-recommender/SKILL.md`
 - **agent-command-development** — Create portable agent commands and task entrypoints with validated arguments, explicit side effects and adapters for slash-command-capable hosts. — `../../../atomic-skills/agent-command-development/SKILL.md`
+- **ai-platform-backup-recovery** — Restore chat, identities, files, vector state and checkpoints from multi-store backups. — `../../../atomic-skills/ai-platform-backup-recovery/SKILL.md`
+- **ai-platform-capacity-cost** — Measure LLM app p95, model/tool costs, quotas and multi-replica failures before scaling. — `../../../atomic-skills/ai-platform-capacity-cost/SKILL.md`
+- **ai-platform-deployment-config** — Deploy and troubleshoot versioned AI app config, networks, secrets and effective overrides. — `../../../atomic-skills/ai-platform-deployment-config/SKILL.md`
+- **ai-platform-release-migration** — Upgrade AI hosts, agent SDKs, protocols and data schemas with staged compatibility and rollback. — `../../../atomic-skills/ai-platform-release-migration/SKILL.md`
 - **ai-regression-gate** — Deterministically check quality, safety, provenance, cost and latency before independent release authorization. — `../../../atomic-skills/ai-regression-gate/SKILL.md`
 - **apple-app-store-publishing** — Universal Apple App Store readiness, signing, privacy, payments, TestFlight, review, release and optimization across native and cross-platform projects. — `../../../atomic-skills/apple-app-store-publishing/SKILL.md`
 - **bootstrap** — Project bootstrapping orchestrator for repos that depend on Vercel-linked resources (databases, auth, and managed integrations). Use when setting up or repairing a repository so linking — `../../../atomic-skills/bootstrap/SKILL.md`
