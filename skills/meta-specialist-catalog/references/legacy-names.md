@@ -27,7 +27,7 @@ Each entry is **original skill ID** (frontmatter `name` if different) — owning
 - **agent-integration-security-review** — meta-security-compliance, meta-testing-quality — `../../../atomic-skills/agent-integration-security-review/SKILL.md`
 - **agent-lifecycle-hook-development** — meta-agent-systems, meta-security-compliance — `../../../atomic-skills/agent-lifecycle-hook-development/SKILL.md`
 - **agent-mcp-integration** — meta-agent-systems, meta-workplace-integrations — `../../../atomic-skills/agent-mcp-integration/SKILL.md`
-- **agent-openapi-tools** — meta-agent-systems, meta-backend-services, meta-workplace-integrations — `../../../atomic-skills/agent-openapi-tools/SKILL.md`
+- **agent-openapi-tools** — meta-agent-systems, meta-backend-services — `../../../atomic-skills/agent-openapi-tools/SKILL.md`
 - **agent-policy-hook-rules** — meta-agent-systems, meta-security-compliance — `../../../atomic-skills/agent-policy-hook-rules/SKILL.md`
 - **agent-role-development** — meta-agent-systems, meta-software-architecture — `../../../atomic-skills/agent-role-development/SKILL.md`
 - **agent-sandbox-multimodal** — meta-agent-systems, meta-security-compliance — `../../../atomic-skills/agent-sandbox-multimodal/SKILL.md`
@@ -351,7 +351,7 @@ Each entry is **original skill ID** (frontmatter `name` if different) — owning
 - **mcp-interactive-app-builder** — meta-agent-systems, meta-frontend-web — `../../../atomic-skills/mcp-interactive-app-builder/SKILL.md`
 - **mcp-local-bundle-packager** — meta-agent-systems, meta-devops-cloud — `../../../atomic-skills/mcp-local-bundle-packager/SKILL.md`
 - **mcp-server-design-router** — meta-agent-systems, meta-software-architecture — `../../../atomic-skills/mcp-server-design-router/SKILL.md`
-- **mcp-tool-authorization** — meta-agent-systems, meta-security-compliance, meta-backend-services — `../../../atomic-skills/mcp-tool-authorization/SKILL.md`
+- **mcp-tool-authorization** — meta-agent-systems, meta-security-compliance — `../../../atomic-skills/mcp-tool-authorization/SKILL.md`
 - **medical-marketologist** — meta-clinical-health — `../../../atomic-skills/medical-marketologist/SKILL.md`
 - **meeting-prep** — meta-finance-payments — `../../../atomic-skills/meeting-prep/SKILL.md`
 - **memo-builder** — meta-finance-payments — `../../../atomic-skills/memo-builder/SKILL.md`
@@ -475,7 +475,7 @@ Each entry is **original skill ID** (frontmatter `name` if different) — owning
 - **python-pro** — meta-software-architecture — `../../../atomic-skills/python-pro/SKILL.md`
 - **quickgo-skill** — meta-molecular-discovery — `../../../atomic-skills/quickgo-skill/SKILL.md`
 - **rag-architect** — meta-agent-systems, meta-software-architecture — `../../../atomic-skills/rag-architect/SKILL.md`
-- **rag-content-access-lifecycle** — meta-agent-systems, meta-machine-learning, meta-security-compliance — `../../../atomic-skills/rag-content-access-lifecycle/SKILL.md`
+- **rag-content-access-lifecycle** — meta-agent-systems, meta-machine-learning — `../../../atomic-skills/rag-content-access-lifecycle/SKILL.md`
 - **rag-optimizer** — meta-agent-systems, meta-machine-learning — `../../../atomic-skills/rag-optimizer/SKILL.md`
 - **rails-expert** — meta-backend-services — `../../../atomic-skills/rails-expert/SKILL.md`
 - **ray-distributed-computing** — meta-devops-cloud, meta-software-architecture — `../../../atomic-skills/ray-distributed-computing/SKILL.md`

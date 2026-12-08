@@ -1,6 +1,6 @@
 # Children of meta-backend-services
 
-44 atomic skills. Search **in this Markdown file** for the required topic or name; no script is involved.
+43 atomic skills. Search **in this Markdown file** for the required topic or name; no script is involved.
 
 Each entry is **original skill ID** — when to use — exact SKILL.md path **relative to this `references/` directory** (three levels up to the atomic skill root).
 
@@ -22,7 +22,6 @@ Each entry is **original skill ID** — when to use — exact SKILL.md path **re
 - **graphql-architect** — Use when designing GraphQL schemas, implementing Apollo Federation, or building real-time subscriptions. Invoke for schema design, resolvers with DataLoader, query optimization, federat — `../../../atomic-skills/graphql-architect/SKILL.md`
 - **langfuse-backend-dev-guidelines** — Comprehensive backend development guide for Langfuse's Next.js 14/tRPC/Express/TypeScript monorepo. Use when creating tRPC routers, public API endpoints, BullMQ queue processors, servic — `../../../atomic-skills/langfuse-backend-dev-guidelines/SKILL.md`
 - **laravel-specialist** — Build and configure Laravel 10+ applications, including creating Eloquent models and relationships, implementing Sanctum authentication, configuring Horizon queues, designing RESTful AP — `../../../atomic-skills/laravel-specialist/SKILL.md`
-- **mcp-tool-authorization** — Authorize MCP discovery, tools/call and upstream records for each user. — `../../../atomic-skills/mcp-tool-authorization/SKILL.md`
 - **micro** — Expert guidance for micro — asynchronous HTTP microservices framework by Vercel. Use when building lightweight HTTP servers, API endpoints, or microservices using the micro library. — `../../../atomic-skills/micro/SKILL.md`
 - **mongodb-atlas-local** — This skill should be used when setting up, debugging, or operating MongoDB Atlas Local environments for development, especially host-networked Docker setups, auth-enabled local instance — `../../../atomic-skills/mongodb-atlas-local/SKILL.md`
 - **mongodb-operator** — This skill should be used when designing, reviewing, or troubleshooting MongoDB usage in application code, including schemas, indexes, query paths, collection growth, persistence failur — `../../../atomic-skills/mongodb-operator/SKILL.md`
