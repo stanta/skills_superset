@@ -4,6 +4,7 @@ description: >
   Use this normal Agent Skill first for application security, authentication, vulnerability review and privacy. Decompose the request and select concrete atomic skills using ordinary file search and its child catalog. Typical requests: threat model, authentication, security audit. Also covers Rust unsafe, FFI, RustSec advisories and Cargo dependency policy.
   Additional scope: GitHub Actions supply-chain and workflow security; channel access policy, agent security orchestration and hook enforcement.
   App Store scope: App Store privacy declarations, SDK manifests, tracking, account deletion and conditional store compliance.
+  Cross-platform AI host scope: ai-platform-identity-acl, agent-integration-security-review, agent-sandbox-multimodal, mcp-tool-authorization, rag-content-access-lifecycle; пользовательские агенты, инструменты, SDK и ACL.
 ---
 
 # meta-security-compliance
@@ -42,3 +43,8 @@ Catalog: [references/members.md](references/members.md). Resolve paths listed th
 ## Apple App Store publishing
 
 For App Store submission-specific policy gates, follow `../../atomic-skills/apple-app-store-publishing/SKILL.md` through meta-mobile-desktop or meta-devops-cloud. Add this domain's specialists for privacy or regulatory findings. This is a cross-domain route, not a third catalog ownership assignment.
+
+
+## Portable AI host routes
+
+For tasks involving AI application runtimes, search [the local catalog](references/members.md) for `ai-platform-identity-acl`, `agent-integration-security-review`, `agent-sandbox-multimodal`, `mcp-tool-authorization`, `rag-content-access-lifecycle`. Open 1–3 relevant atomic skills; consult the [host adapter guide](../../docs/guides/agent-platform-adapters.md) only for installed-host configuration.

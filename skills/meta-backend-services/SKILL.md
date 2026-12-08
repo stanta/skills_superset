@@ -3,6 +3,7 @@ name: meta-backend-services
 description: >
   Use this normal Agent Skill first for backend APIs, databases, cache, data services and server applications. Decompose the request and select concrete atomic skills using ordinary file search and its child catalog. Typical requests: REST and GraphQL APIs, database queries, ScyllaDB architecture/operations, server integration. Also covers Rust/Tokio services, WebSocket backpressure and graceful shutdown.
   Simplicity scope: backend overengineering, YAGNI/AHA, modular monolith decisions, abstraction and layer bloat; упрощение бэкенда, раздувание архитектуры.
+  Cross-platform AI host scope: ai-platform-backup-recovery, ai-platform-deployment-config, ai-platform-identity-acl, agent-openapi-tools, agent-service-api-integration, agent-workflow-approval-state, mcp-tool-authorization; пользовательские агенты, инструменты, SDK и ACL.
 ---
 
 # meta-backend-services
@@ -39,3 +40,8 @@ Do not infer the full procedure from catalog excerpts, run scripts or MCP for di
 - Rust or Tokio backend: select `rust-engineer` for service implementation, cancellation, backpressure and WebSocket protocols; add an API or database specialist if required.
 
 Catalog: [references/members.md](references/members.md). Resolve paths listed there from the catalog's directory (`../../../atomic-skills/`), not from the repository root.
+
+
+## Portable AI host routes
+
+For tasks involving AI application runtimes, search [the local catalog](references/members.md) for `ai-platform-backup-recovery`, `ai-platform-deployment-config`, `ai-platform-identity-acl`, `agent-openapi-tools`, `agent-service-api-integration`, `agent-workflow-approval-state`, `mcp-tool-authorization`. Open 1–3 relevant atomic skills; consult the [host adapter guide](../../docs/guides/agent-platform-adapters.md) only for installed-host configuration.

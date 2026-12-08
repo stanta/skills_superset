@@ -6,6 +6,7 @@ description: >
   Additional scope: agent skill evaluations and formal proof verification.
   Complexity scope: independent PR/diff review for overengineering, bloat, speculative abstractions and scope growth; ревью сложности, оверинжиниринг.
   Focused methods: risk-first review, baseline/current/candidate A/B trials, hidden behavioral checks, completeness and failure accounting; сравнительные испытания скиллов.
+  Cross-platform AI host scope: agent-integration-security-review; пользовательские агенты, инструменты, SDK и ACL.
 ---
 
 # meta-testing-quality
@@ -51,3 +52,8 @@ Use the existing file-search tool on the exact path from the child catalog; for 
 - **self-refinement** — Use bounded candidate search and feedback-based correction (BestOfN, Refine) for verifiable outputs. Read `../../atomic-skills/self-refinement/SKILL.md`.
 - **tool-use-optimizer** — Evaluate agent tool selection, argument construction and bounded recovery with ReAct or approved MCP adapters. Read `../../atomic-skills/tool-use-optimizer/SKILL.md`.
 - **ai-regression-gate** — Deterministically check quality, safety, provenance, cost and latency before independent release authorization. Read `../../atomic-skills/ai-regression-gate/SKILL.md`.
+
+
+## Portable AI host routes
+
+For tasks involving AI application runtimes, search [the local catalog](references/members.md) for `agent-integration-security-review`. Open 1–3 relevant atomic skills; consult the [host adapter guide](../../docs/guides/agent-platform-adapters.md) only for installed-host configuration.

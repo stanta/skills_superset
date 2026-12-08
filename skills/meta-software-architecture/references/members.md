@@ -1,6 +1,6 @@
 # Children of meta-software-architecture
 
-75 atomic skills. Search **in this Markdown file** for the required topic or name; no script is involved.
+77 atomic skills. Search **in this Markdown file** for the required topic or name; no script is involved.
 
 Each entry is **original skill ID** — when to use — exact SKILL.md path **relative to this `references/` directory** (three levels up to the atomic skill root).
 
@@ -10,6 +10,8 @@ Each entry is **original skill ID** — when to use — exact SKILL.md path **re
 - **agent-extension-settings** — Design portable configuration and local state for agent extensions with schema validation, safe defaults, secret isolation and clear precedence. — `../../../atomic-skills/agent-extension-settings/SKILL.md`
 - **agent-instructions-maintainer** — Audit and maintain CLAUDE.md, AGENTS.md, repository agent rules and equivalent instruction files for any coding agent without overwriting project intent. — `../../../atomic-skills/agent-instructions-maintainer/SKILL.md`
 - **agent-role-development** — Design bounded specialist agent roles and subagents with explicit delegation, tool permissions, outputs and host-neutral manifests. — `../../../atomic-skills/agent-role-development/SKILL.md`
+- **agent-sdk-runtime-boundary** — Extend a host runtime or remote agent worker while preserving owned identity and policies. — `../../../atomic-skills/agent-sdk-runtime-boundary/SKILL.md`
+- **ai-platform-release-migration** — Evolve AI host/protocol/data versions with explicit compatibility and migration boundaries. — `../../../atomic-skills/ai-platform-release-migration/SKILL.md`
 - **angular-architect** — Generates Angular 17+ standalone components, configures advanced routing with lazy loading and guards, implements NgRx state management, applies RxJS patterns, and optimizes bundle perf — `../../../atomic-skills/angular-architect/SKILL.md`
 - **architecture-designer** — Use when designing new high-level system architecture, reviewing existing designs, or making architectural decisions. Invoke to create architecture diagrams, write Architecture Decision — `../../../atomic-skills/architecture-designer/SKILL.md`
 - **blockchain-node-architect** — Blockchain node architecture, protocol-correct execution and consensus boundaries, P2P, state/storage, synchronization, reorg and validator safety — `../../../atomic-skills/blockchain-node-architect/SKILL.md`

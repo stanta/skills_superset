@@ -7,6 +7,7 @@ description: >
   Additional scope: Google Play app and game publication, release readiness, policy gates, Android signing, test tracks, submission automation and store optimization.
   App Store scope: App Store release pipelines, signing, App Store Connect, TestFlight, staged updates and release evidence.
   Cleanup scope: obsolete feature flags, unused dependencies and code/configuration bloat; удаление устаревшего кода.
+  Cross-platform AI host scope: ai-platform-backup-recovery, ai-platform-capacity-cost, ai-platform-deployment-config, ai-platform-release-migration; пользовательские агенты, инструменты, SDK и ACL.
 ---
 
 # meta-devops-cloud
@@ -57,3 +58,8 @@ For Apple release automation, start with `../../atomic-skills/apple-app-store-pu
 Use the existing file-search tool on the exact path from the child catalog; for these requests select the relevant skill and read its full body. Do not load every DSPy-derived skill at once.
 
 - **ai-regression-gate** — Deterministically check quality, safety, provenance, cost and latency before independent release authorization. Read `../../atomic-skills/ai-regression-gate/SKILL.md`.
+
+
+## Portable AI host routes
+
+For tasks involving AI application runtimes, search [the local catalog](references/members.md) for `ai-platform-backup-recovery`, `ai-platform-capacity-cost`, `ai-platform-deployment-config`, `ai-platform-release-migration`. Open 1–3 relevant atomic skills; consult the [host adapter guide](../../docs/guides/agent-platform-adapters.md) only for installed-host configuration.

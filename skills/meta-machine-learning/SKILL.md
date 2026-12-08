@@ -3,6 +3,7 @@ name: meta-machine-learning
 description: >
   DSPy optimization scope: llm-eval-engineer, prompt-optimizer, few-shot-learning, rag-optimizer, model-cost-optimizer.
   Use this normal Agent Skill first for machine learning, embeddings, model inference and generative AI. Decompose the request and select concrete atomic skills using ordinary file search and its child catalog. Typical requests: Ray Data/Train/Tune/Serve and distributed ML;  train models, vector embeddings, ML inference.
+  Cross-platform AI host scope: llm-provider-compatibility-gate, rag-content-access-lifecycle; пользовательские агенты, инструменты, SDK и ACL.
 ---
 
 # meta-machine-learning
@@ -44,3 +45,8 @@ Use the existing file-search tool on the exact path from the child catalog; for 
 - **few-shot-learning** — Choose and validate demonstrations with LabeledFewShot and BootstrapFewShot without changing model weights. Read `../../atomic-skills/few-shot-learning/SKILL.md`.
 - **rag-optimizer** — Improve retrieval-augmented generation with separate retrieval, grounding, answer-quality and efficiency metrics. Read `../../atomic-skills/rag-optimizer/SKILL.md`.
 - **model-cost-optimizer** — Choose model routing and optimizer configurations that meet measured quality/safety floors at lower complete lifecycle cost. Read `../../atomic-skills/model-cost-optimizer/SKILL.md`.
+
+
+## Portable AI host routes
+
+For tasks involving AI application runtimes, search [the local catalog](references/members.md) for `llm-provider-compatibility-gate`, `rag-content-access-lifecycle`. Open 1–3 relevant atomic skills; consult the [host adapter guide](../../docs/guides/agent-platform-adapters.md) only for installed-host configuration.

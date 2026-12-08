@@ -3,6 +3,7 @@ name: meta-workplace-integrations
 description: >
   Use this normal Agent Skill first for Google, Slack, Notion, collaboration tools and business integrations. Decompose the request and select concrete atomic skills using ordinary file search and its child catalog. Typical requests: workspace apps, project collaboration, automation.
   Additional scope: cross-runtime MCP connections to workplace tools.
+  Cross-platform AI host scope: agent-openapi-tools; пользовательские агенты, инструменты, SDK и ACL.
 ---
 
 # meta-workplace-integrations
@@ -34,3 +35,8 @@ Do not infer the full procedure from catalog excerpts, run scripts or MCP for di
 - automation: select a matching Start skill from `references/members.md`; add Support or Check only if the task requires it.
 
 Catalog: [references/members.md](references/members.md). Resolve paths listed there from the catalog's directory (`../../../atomic-skills/`), not from the repository root.
+
+
+## Portable AI host routes
+
+For tasks involving AI application runtimes, search [the local catalog](references/members.md) for `agent-openapi-tools`. Open 1–3 relevant atomic skills; consult the [host adapter guide](../../docs/guides/agent-platform-adapters.md) only for installed-host configuration.
