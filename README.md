@@ -44,8 +44,12 @@ For a request naming a particular original skill, use [the exact-name registry](
 - [`meta-customer-communications`](skills/meta-customer-communications/SKILL.md) — Twilio, Zoom, voice, email and messaging.
 - [`meta-commerce-platforms`](skills/meta-commerce-platforms/SKILL.md) — Shopify, ecommerce and checkout.
 - [`meta-browser-automation`](skills/meta-browser-automation/SKILL.md) — browser navigation, testing and scraping.
-- [`meta-web3-blockchain`](skills/meta-web3-blockchain/SKILL.md) — blockchain nodes and validators, TON, smart contracts and Web3.
+- [`meta-web3-blockchain`](skills/meta-web3-blockchain/SKILL.md) — blockchain nodes and validators, TON, smart contracts, Ethereum EIP/ERC standards and Web3.
 - [`meta-specialist-catalog`](skills/meta-specialist-catalog/SKILL.md) — rare domains and exact lookup of an original skill.
+
+## Ethereum standards authoring
+
+[ethereum-eip-erc](atomic-skills/ethereum-eip-erc/SKILL.md) is a project-neutral workflow for researching, drafting, reviewing and preparing EIPs and ERCs. Discover it through `meta-web3-blockchain` or `meta-software-architecture`, then load only the needed references. It covers EIP-1, prior art, minimal normative interfaces, security, conformance, discussion and current upstream validation. It does not replace implementation skills or grant permission to publish.
 
 ## Portable AI application and agent-host skills
 

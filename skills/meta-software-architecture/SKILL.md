@@ -3,6 +3,7 @@ name: meta-software-architecture
 description: >
   DSPy optimization scope: task-contract-designer, multi-step-reasoning, agent-architecture-evolver.
   Use this normal Agent Skill first for software design, distributed computing and systems architecture, programming, code review and refactoring. Decompose the request and select concrete atomic skills using ordinary file search and its child catalog. Typical requests: Ray Core, distributed actors, Rust/DANMA shards, ScyllaDB/distributed-data architecture; software architecture, distributed systems design, distributed computation, code review, refactor plan.
+  Ethereum interoperability standards scope: EIP/ERC proposal design, normative API semantics, compatibility, prior art and review; разработка EIP/ERC.
   Additional scope: Git collaboration and GitHub pull request review; portable agent roles, extension packages, instructions and MCP server architecture.
   Simplicity scope: Lean, KISS, YAGNI, AHA, overengineering, architecture/code bloat, obsolete-code removal and complexity review; оверинжиниринг, раздувание кода, упрощение архитектуры.
   Focused methods: Ponytail-inspired solution ladder, risk-first review and shortcut debt with observable revisit conditions; лестница решений, временные компромиссы.
@@ -32,6 +33,8 @@ If your file-search tool cannot filter to an exact file, restrict it to the pare
 Do not infer the full procedure from catalog excerpts, run scripts or MCP for discovery, or search all of `../../atomic-skills/` on the first level. Repeat the scoped file search only for selected children.
 
 ## Typical decomposition
+
+- Ethereum protocol or application interoperability proposal: select `ethereum-eip-erc`; use minimal architecture or code review only for a separate applicable subtask. For generic non-Ethereum APIs use the relevant architecture/API skill instead.
 
 - minimal adequate architecture or speculative service/framework expansion: read `../../atomic-skills/design-minimal-architecture/SKILL.md` as Start.
 - simplify abstractions, layers or module boundaries with behavior preserved: read `../../atomic-skills/simplify-code-structure/SKILL.md` as Start.

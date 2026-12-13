@@ -142,3 +142,7 @@ plan, never in this shared skill.
 ## DSPy-derived LLM optimization skills
 
 The repository includes [12 DSPy-inspired Agent Skills](guides/dspy-agent-skills.md). Discover them through `meta-agent-systems`, `meta-machine-learning`, `meta-testing-quality`, `meta-software-architecture`, `meta-research-knowledge` or `meta-devops-cloud` and their normal `references/members.md` catalogs. Each child remains in `../atomic-skills/`; no new first-level meta-skill or agent-time loader is required.
+
+## Ethereum EIP/ERC routing
+
+Start with [meta-web3-blockchain](../skills/meta-web3-blockchain/SKILL.md) or [meta-software-architecture](../skills/meta-software-architecture/SKILL.md) for Ethereum-specific standards design. Both member catalogs and the exact-name registry point to [ethereum-eip-erc](../atomic-skills/ethereum-eip-erc/SKILL.md). The skill is project-neutral and uses current official proposal rules and validators; read the applicable references only. Ordinary implementation of existing standards routes to implementation skills. No first-level skill, loader or extra runtime is introduced.

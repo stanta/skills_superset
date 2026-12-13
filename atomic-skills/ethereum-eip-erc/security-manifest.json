@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "risk_tier": "S2",
+  "capabilities": {
+    "filesystem_read": [
+      "workspace/**",
+      "skill resources"
+    ],
+    "filesystem_write": [
+      "task-authorized proposal drafts and review reports in workspace"
+    ],
+    "network_hosts": [
+      "eips.ethereum.org",
+      "github.com",
+      "api.github.com",
+      "raw.githubusercontent.com",
+      "ethereum-magicians.org",
+      "ethresear.ch",
+      "www.rfc-editor.org",
+      "docs.soliditylang.org",
+      "agentskills.io"
+    ],
+    "shell_commands": [
+      "task-scoped read-only inspection",
+      "existing authorized proposal validation and tests"
+    ],
+    "tools": [],
+    "requires_human_approval": [
+      "external publication or pull request",
+      "status or authorship change",
+      "installation of tooling",
+      "expansion of network or filesystem scope"
+    ]
+  },
+  "prohibited": [
+    "credential_access",
+    "wallet_or_transaction_operations",
+    "unapproved_external_mutation",
+    "unapproved_production_mutation",
+    "persistence",
+    "security_boundary_bypass"
+  ],
+  "notes": "Capabilities are upper bounds, not grants. No bundled executable, runtime service, or credential requirement. Read-only research; authorized local drafting and validation only by default."
+}

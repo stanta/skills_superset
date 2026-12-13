@@ -205,6 +205,7 @@ Each entry is **original skill ID** (frontmatter `name` if different) — owning
 - **epigraphdb-skill** — meta-genomics-omics — `../../../atomic-skills/epigraphdb-skill/SKILL.md`
 - **eqtl-catalogue-skill** — meta-genomics-omics — `../../../atomic-skills/eqtl-catalogue-skill/SKILL.md`
 - **equity-model-update** — meta-machine-learning — `../../../atomic-skills/equity-model-update/SKILL.md`
+- **ethereum-eip-erc** — meta-web3-blockchain, meta-software-architecture — `../../../atomic-skills/ethereum-eip-erc/SKILL.md`
 - **eva-skill** — meta-genomics-omics — `../../../atomic-skills/eva-skill/SKILL.md`
 - **evaluate-plugin** — meta-agent-systems — `../../../atomic-skills/evaluate-plugin/SKILL.md`
 - **evaluate-skill** — meta-agent-systems — `../../../atomic-skills/evaluate-skill/SKILL.md`
