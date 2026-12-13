@@ -1,6 +1,6 @@
 # Children of meta-software-architecture
 
-77 atomic skills. Search **in this Markdown file** for the required topic or name; no script is involved.
+78 atomic skills. Search **in this Markdown file** for the required topic or name; no script is involved.
 
 Each entry is **original skill ID** — when to use — exact SKILL.md path **relative to this `references/` directory** (three levels up to the atomic skill root).
 
@@ -31,6 +31,7 @@ Each entry is **original skill ID** — when to use — exact SKILL.md path **re
 - **distributed-dbms-architect** — Design and audit distributed DBMS architecture, consistency contracts, consensus, transaction protocols, shard placement and failover — `../../../atomic-skills/distributed-dbms-architect/SKILL.md`
 - **dotnet-core-expert** — Use when building .NET 8 applications with minimal APIs, clean architecture, or cloud-native microservices. Invoke for Entity Framework Core, CQRS with MediatR, JWT authentication, AOT  — `../../../atomic-skills/dotnet-core-expert/SKILL.md`
 - **embedded-systems** — Use when developing firmware for microcontrollers, implementing RTOS applications, or optimizing power consumption. Invoke for STM32, ESP32, FreeRTOS, bare-metal, power optimization, re — `../../../atomic-skills/embedded-systems/SKILL.md`
+- **ethereum-eip-erc** — Research, design, draft, review and prepare EIP/ERC standards; prior art, interoperability, normative semantics, EIP-1, security, conformance and submission. — `../../../atomic-skills/ethereum-eip-erc/SKILL.md`
 - **figma-code-connect** — Creates and maintains Figma Code Connect template files that map Figma components to code snippets. Use when the user mentions Code Connect, Figma component mapping, design-to-code tran — `../../../atomic-skills/figma-code-connect/SKILL.md`
 - **game-developer** — Use when building game systems, implementing Unity/Unreal Engine features, or optimizing game performance. Invoke to implement ECS architecture, configure physics systems and colliders, — `../../../atomic-skills/game-developer/SKILL.md`
 - **git-core-workflows** — Use when starting, organizing or synchronizing Git branches, staging, commits, merges and rebases. — `../../../atomic-skills/git-core-workflows/SKILL.md`

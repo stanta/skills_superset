@@ -1,7 +1,7 @@
 ---
 name: meta-web3-blockchain
 description: >
-  Use this normal Agent Skill first for blockchain nodes, validators, P2P, sync, TON, Web3, wallets and smart contracts. Decompose the request and select concrete atomic skills using ordinary file search and its child catalog. Typical requests: blockchain node architecture, validator safety, state synchronization, TON contracts, wallets, Web3 apps. Russian queries: блокчейн-нода; валидатор; синхронизация; TON; смарт-контракт.
+  Use this normal Agent Skill first for blockchain nodes, validators, P2P, sync, TON, Web3, wallets, smart contracts and Ethereum EIP/ERC standards authoring, review and governance. Decompose the request and select concrete atomic skills using ordinary file search and its child catalog. Typical requests: blockchain node architecture, validator safety, state synchronization, TON contracts, wallets, Web3 apps. Russian queries: блокчейн-нода; валидатор; синхронизация; TON; смарт-контракт; EIP; ERC; стандарт Ethereum.
 ---
 
 # meta-web3-blockchain
@@ -27,6 +27,8 @@ If your file-search tool cannot filter to an exact file, restrict it to the pare
 Do not infer the full procedure from catalog excerpts, run scripts or MCP for discovery, or search all of `../../atomic-skills/` on the first level. Repeat the scoped file search only for selected children.
 
 ## Typical decomposition
+
+- Ethereum Improvement Proposal / Ethereum Request for Comments: select `ethereum-eip-erc` for prior art, scope, drafting, normative review and submission preparation; ordinary implementation of an existing standard does not require the authoring workflow.
 
 - Blockchain nodes/validators: select blockchain-node-architect from `references/members.md`; add Support or Check only if the task requires it.
 - TON contracts: select a matching Start skill from `references/members.md`; add Support or Check only if the task requires it.
