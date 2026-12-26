@@ -269,6 +269,9 @@ Each entry is **original skill ID** (frontmatter `name` if different) — owning
 - **gitlab-cicd-devsecops** — meta-devops-cloud, meta-security-compliance — `../../../atomic-skills/gitlab-cicd-devsecops/SKILL.md`
 - **gitlab-development** — meta-devops-cloud — `../../../atomic-skills/gitlab-development/SKILL.md`
 - **glove-embeddings** — meta-machine-learning — `../../../atomic-skills/glove-embeddings/SKILL.md`
+- **svd-numerical-methods** — meta-machine-learning — `../../../atomic-skills/svd-numerical-methods/SKILL.md`
+- **svd-semantic-embeddings** — meta-machine-learning — `../../../atomic-skills/svd-semantic-embeddings/SKILL.md`
+- **svd-multiscale-research** — meta-machine-learning — `../../../atomic-skills/svd-multiscale-research/SKILL.md`
 - **gnomad-graphql-skill** — meta-backend-services — `../../../atomic-skills/gnomad-graphql-skill/SKILL.md`
 - **golang-pro** — meta-software-architecture — `../../../atomic-skills/golang-pro/SKILL.md`
 - **google-colab-python** — meta-workplace-integrations, meta-software-architecture — `../../../atomic-skills/google-colab-python/SKILL.md`
