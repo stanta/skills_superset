@@ -11,6 +11,9 @@ Each entry is **original skill ID** — when to use — exact SKILL.md path **re
 - **few-shot-learning** — Choose and validate demonstrations with LabeledFewShot and BootstrapFewShot without changing model weights. — `../../../atomic-skills/few-shot-learning/SKILL.md`
 - **fine-tuning-expert** — Use when fine-tuning LLMs, training custom models, or adapting foundation models for specific tasks. Invoke for configuring LoRA/QLoRA adapters, preparing JSONL training datasets, setti — `../../../atomic-skills/fine-tuning-expert/SKILL.md`
 - **glove-embeddings** — Select, train, load, audit and evaluate GloVe vectors; contrast with SVD and integrate lexical vectors into SemMap/ConceptNet graphs. — `../../../atomic-skills/glove-embeddings/SKILL.md`
+- **svd-numerical-methods** — Numerical SVD, sparse and randomized solvers, rank selection and validation — `../../../atomic-skills/svd-numerical-methods/SKILL.md`
+- **svd-semantic-embeddings** — PPMI/SVD lexical and document embeddings, symmetric weighting and GloVe comparison — `../../../atomic-skills/svd-semantic-embeddings/SKILL.md`
+- **svd-multiscale-research** — Spectral and geometric hierarchy, self-similarity and null-model validation — `../../../atomic-skills/svd-multiscale-research/SKILL.md`
 - **idea-generation** — Use when triaging public-equity idea candidates. Do not use for final trade recommendations, pitches, memos, or models. — `../../../atomic-skills/idea-generation/SKILL.md`
 - **langfuse-add-model-price** — Add new LLM model pricing entries to Langfuse's default-model-prices.json. Use when adding model prices, updating model pricing, creating model entries, adding Claude/OpenAI/Anthropic/G — `../../../atomic-skills/langfuse-add-model-price/SKILL.md`
 - **llm-eval-engineer** — Build reproducible LLM and agent evaluations with leakage-resistant datasets, slices, metrics and confidence-aware reporting. — `../../../atomic-skills/llm-eval-engineer/SKILL.md`
