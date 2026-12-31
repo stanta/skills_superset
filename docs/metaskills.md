@@ -146,3 +146,7 @@ The repository includes [12 DSPy-inspired Agent Skills](guides/dspy-agent-skills
 ## Ethereum EIP/ERC routing
 
 Start with [meta-web3-blockchain](../skills/meta-web3-blockchain/SKILL.md) or [meta-software-architecture](../skills/meta-software-architecture/SKILL.md) for Ethereum-specific standards design. Both member catalogs and the exact-name registry point to [ethereum-eip-erc](../atomic-skills/ethereum-eip-erc/SKILL.md). The skill is project-neutral and uses current official proposal rules and validators; read the applicable references only. Ordinary implementation of existing standards routes to implementation skills. No first-level skill, loader or extra runtime is introduced.
+
+## TON smart contract development routing
+
+Start with [meta-web3-blockchain](../skills/meta-web3-blockchain/SKILL.md) for TON implementation or [meta-security-compliance](../skills/meta-security-compliance/SKILL.md) for TON security review. Both catalogs and the exact-name registry resolve [ton-smart-contract-developer](../atomic-skills/ton-smart-contract-developer/SKILL.md). It covers Tolk/Acton, TVM, TL-B, TEP standards, Jettons, NFTs, asynchronous value conservation, bounce handling, legacy maintenance and release gates. Load only relevant references. The original `ton-smart-contracts-specialist` remains a compatibility route for project-specific voting/passport integrations. No new top-level meta-skill or agent-time script is needed.

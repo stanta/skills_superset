@@ -1,0 +1,8 @@
+# Release and operations
+
+- Pin compiler, Acton/legacy tools, dependencies and build environment; commit lockfiles. Verify provenance and licenses. CI should build, run tests, static checks where supported, gas regression and relevant fuzz tests. Never embed seed phrases or keys in code, fixtures, logs or agent context.
+- Generate deployment manifest: network, workchain, source revision, compiler/tool versions, code hash, StateInit hash/address, initialization parameters, schema version, privileged roles and upgrade policy. Reproduce independently. Verify contract source through supported explorer/verifier when applicable.
+- Deploy to testnet only with authorization and test funds. Run smoke tests, negative paths, wallet interaction and trace reconciliation. Compare on-chain code and state with manifest.
+- Mainnet gate: explicit operator authorization, reviewed deployment plan, sufficient reserve, independent audit for material funds, secure signer/multisig as appropriate, key rotation/recovery process, bounded exposure and monitored launch. Do not auto-execute a transaction because a test passed.
+- Monitor storage/TON reserve, failed traces, pending operations, balance conservation, unexpected code/admin changes and indexer lag. Set thresholds from measured workload. Use read-only monitoring by default. Document incident escalation and safe pause/recovery options; do not promise rollback where chain effects are irreversible.
+- Report actual commands and results, hashes, addresses only after verification, limitations, and outstanding findings. Never label an untested build as production ready.

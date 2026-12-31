@@ -1,11 +1,13 @@
 ---
 name: ton-smart-contracts-specialist
-description: Use when working on TON smart contracts, Tact/FunC code, opcode design, contract wrappers, or contract-to-app integration boundaries in this workspace.
+description: Legacy project-specific TON Tact/FunC voting and passport contracts, opcode design, wrappers, and app integration in the Architecton voting workspace.
 source_repo: https://github.com/tact-lang/tact
 source_validation: GitHub research confirmed 5+ stars/forks; observed public signals included ~687 stars and ~217 forks on 2026-03-13.
 ---
 
 # ton-smart-contracts-specialist
+
+For general TON engineering, security, Tolk/Acton, or migration, use [ton-smart-contract-developer](../ton-smart-contract-developer/SKILL.md) as the primary skill. This legacy skill retains the original project-specific integration guidance and exact-name compatibility; verify that the referenced project files actually exist before relying on them.
 
 ## Purpose
 
