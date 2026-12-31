@@ -626,6 +626,7 @@ Each entry is **original skill ID** (frontmatter `name` if different) — owning
 - **three-statement-model-builder** — meta-machine-learning — `../../../atomic-skills/three-statement-model-builder/SKILL.md`
 - **three-webgl-game** — meta-frontend-web — `../../../atomic-skills/three-webgl-game/SKILL.md`
 - **threejs-data-visualization** — meta-data-analytics — `../../../atomic-skills/threejs-data-visualization/SKILL.md`
+- **ton-smart-contract-developer** — meta-web3-blockchain, meta-security-compliance — `../../../atomic-skills/ton-smart-contract-developer/SKILL.md`
 - **ton-smart-contracts-specialist** — meta-web3-blockchain — `../../../atomic-skills/ton-smart-contracts-specialist/SKILL.md`
 - **tool-use-optimizer** — meta-agent-systems, meta-testing-quality — `../../../atomic-skills/tool-use-optimizer/SKILL.md`
 - **tpmi-phewas-skill** — meta-genomics-omics — `../../../atomic-skills/tpmi-phewas-skill/SKILL.md`

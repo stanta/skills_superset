@@ -1,6 +1,6 @@
 # Children of meta-security-compliance
 
-41 atomic skills. Search **in this Markdown file** for the required topic or name; no script is involved.
+42 atomic skills. Search **in this Markdown file** for the required topic or name; no script is involved.
 
 Each entry is **original skill ID** — when to use — exact SKILL.md path **relative to this `references/` directory** (three levels up to the atomic skill root).
 
@@ -45,3 +45,4 @@ Each entry is **original skill ID** — when to use — exact SKILL.md path **re
 - **twilio-security-compliance-hipaa** — Configure Twilio accounts for HIPAA compliance. Covers BAA requirements, HIPAA Project designation (self-service and support), eligible services list, per-product requirements (Voice, S — `../../../atomic-skills/twilio-security-compliance-hipaa/SKILL.md`
 - **twilio-security-hardening** — Secure Twilio applications against common attacks. Covers credential management (API keys vs auth tokens), request validation (webhook signature verification), PCI DSS compliance, HIPAA — `../../../atomic-skills/twilio-security-hardening/SKILL.md`
 - **vulnerability-writeup** — Turn vulnerability notes, disclosure reports, PoCs, source code, or Codex Security findings into self-contained, sceptically validated, natural-sounding vulnerability reports. Use for o — `../../../atomic-skills/vulnerability-writeup/SKILL.md`
+- **ton-smart-contract-developer** — Design, implement, migrate, test, audit and release TON contracts with Tolk/Acton, TVM, TL-B, Jettons, NFTs, async settlement, bounce handling, gas and security invariants; maintain FunC/Tact. — `../../../atomic-skills/ton-smart-contract-developer/SKILL.md`

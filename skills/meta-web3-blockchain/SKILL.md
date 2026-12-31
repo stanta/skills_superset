@@ -1,7 +1,7 @@
 ---
 name: meta-web3-blockchain
 description: >
-  Use this normal Agent Skill first for blockchain nodes, validators, P2P, sync, TON, Web3, wallets, smart contracts and Ethereum EIP/ERC standards authoring, review and governance. Decompose the request and select concrete atomic skills using ordinary file search and its child catalog. Typical requests: blockchain node architecture, validator safety, state synchronization, TON contracts, wallets, Web3 apps. Russian queries: блокчейн-нода; валидатор; синхронизация; TON; смарт-контракт; EIP; ERC; стандарт Ethereum.
+  Use this normal Agent Skill first for blockchain nodes, validators, P2P, sync, TON (Tolk, Acton, TVM, TL-B, Jettons, NFTs, FunC/Tact), Web3, wallets, smart contracts and Ethereum EIP/ERC standards authoring, review and governance. Decompose the request and select concrete atomic skills using ordinary file search and its child catalog. Typical requests: blockchain node architecture, validator safety, state synchronization, TON contracts, wallets, Web3 apps. Russian queries: блокчейн-нода; валидатор; синхронизация; TON; смарт-контракт; EIP; ERC; стандарт Ethereum.
 ---
 
 # meta-web3-blockchain
@@ -31,7 +31,7 @@ Do not infer the full procedure from catalog excerpts, run scripts or MCP for di
 - Ethereum Improvement Proposal / Ethereum Request for Comments: select `ethereum-eip-erc` for prior art, scope, drafting, normative review and submission preparation; ordinary implementation of an existing standard does not require the authoring workflow.
 
 - Blockchain nodes/validators: select blockchain-node-architect from `references/members.md`; add Support or Check only if the task requires it.
-- TON contracts: select a matching Start skill from `references/members.md`; add Support or Check only if the task requires it.
+- TON contracts (including Tolk/Acton, TVM, TL-B, Jettons, NFTs, asynchronous payments, gas, security audits, and FunC/Tact migration): start with `../../atomic-skills/ton-smart-contract-developer/SKILL.md`. Select `ton-smart-contracts-specialist` only for its legacy project-specific voting/passport integration scope or explicit requests. Read only the new skill's relevant references; add other skills only for separate subtasks.
 - wallets: select a matching Start skill from `references/members.md`; add Support or Check only if the task requires it.
 - Web3 apps: select a matching Start skill from `references/members.md`; add Support or Check only if the task requires it.
 
